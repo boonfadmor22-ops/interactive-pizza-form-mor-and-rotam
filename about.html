@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>אודות | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכונים פשוטים, קלים וטעימים לכל אחד.">
+    <meta name="keywords" content="מתכונים, אוכל קל, שף צעיר, בישול למתחילים">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- קישורי CSS -->
+    <link href="styles/reset.css" rel="stylesheet">
+    <link href="styles/myStyle.css" rel="stylesheet">
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png" />
+</head>
+
+<body class="page-about">
+
+<!-- ===== כותרת עליונה וניווט ראשי ===== -->
+<header class="site-header fancy" role="banner">
+    <div class="nav-card">
+        <!-- לוגו ולינק לדף הבית -->
+        <a class="brand" href="index.html" aria-label="דף הבית">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+        </a>
+
+        <!-- תפריט ניווט ראשי -->
+        <nav class="main-nav" aria-label="ניווט ראשי">
+            <ul>
+                <li><a href="index.html">דף הבית</a></li>
+                <li class="dropdown">
+                    <a href="shakshuka.html">מתכונים </a>
+                    <ul class="dropdown-content">
+                        <li><a href="shakshuka.html">שקשוקה</a></li>
+                        <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                        <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                    </ul>
+                </li>
+                <li><a href="tip.html">טיפים</a></li>
+                <li><a class="active" href="about.html">אודות</a></li>
+                <li><a href="contactUs.html">צור קשר</a></li>
+                <li><a href="siteMap.html">מפת האתר</a></li>
+            </ul>
+        </nav>
+
+        <!-- שדה חיפוש -->
+        <div class="actions">
+            <form class="search" role="search">
+                <input type="search" placeholder="חיפוש מתכון…" />
+                <button type="submit" aria-label="חיפוש">🔍</button>
+            </form>
+        </div>
+    </div>
+</header>
+
+<!-- ===== אזור פתיחה - Hero עיצובי ===== -->
+<section class="about-hero hero-clean">
+    <div class="hero-inner">
+        <div class="hero-copy">
+            <h1>אודות <span>השף הצעיר</span></h1>
+            <p>אנחנו הופכים את המטבח לפשוט, נעים ומצליח - מתכונים קלים, הוראות ברורות וטעם שעושה חיוך.</p>
+            <div class="hero-chips" role="list">
+                <span class="chip" role="listitem">קל</span>
+                <span class="chip" role="listitem">טעים</span>
+                <span class="chip" role="listitem">למתחילים</span>
+            </div>
+        </div>
+
+        <!-- אזור עיצובי עם לוגו -->
+        <div class="hero-visual" aria-hidden="true">
+            <div class="ring big"></div>
+            <div class="ring mid"></div>
+            <div class="ring sm"></div>
+            <div class="circle-photo">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== תוכן ראשי ===== -->
+<main class="about-container">
+
+    <!-- חלק 1: מידע כללי על האתר -->
+    <section class="about-card">
+        <h2 class="about-title">קצת עלינו</h2>
+        <p class="about-text">
+            האתר שלנו מיועד לצעירים שמרגישים טיפה אבודים במטבח.
+            המטרה: לתת מתכונים קלים, טעימים ומשביעים עם הוראות ברורות,
+            כדי להצליח כבר בפעם הראשונה.
+        </p>
+    </section>
+
+    <!-- חלק 2: מה מיוחד באתר -->
+    <section class="about-card">
+        <h2 class="about-title">מה מיוחד באתר?</h2>
+        <ul class="about-list">
+            <li>מתכונים פשוטים למתחילים</li>
+            <li>אנחנו איתך שלב אחרי שלב</li>
+            <li>טיפים קטנים שעושים הבדל גדול</li>
+        </ul>
+    </section>
+
+    <!-- חלק 3: צוות האתר -->
+    <section class="about-card team">
+        <h2 class="about-title">מי אנחנו?</h2>
+        <p class="about-sub">סטודנטיות בשנה א' לטכנולוגיות למידה HIT</p>
+
+        <div class="team-grid">
+            <!-- כרטיס צוות -->
+            <article class="team-item">
+                <figure class="avatar">
+                    <img src="images/עדי ביבי.jpg" alt="עדי ביבי תמונה">
+                </figure>
+                <h3>עדי ביבי</h3>
+                <span class="role">סטודנטית טל"מ</span>
+            </article>
+
+            <article class="team-item">
+                <figure class="avatar">
+                    <img src="images/אור לנציאנו.jpg" alt="אור לנציאנו תמונה">
+                </figure>
+                <h3>אור לנציאנו</h3>
+                <span class="role">סטודנטית טל"מ</span>
+            </article>
+
+            <article class="team-item">
+                <figure class="avatar">
+                    <img src="images/רותם פולברש.jpg" alt="רותם פולברש תמונה">
+                </figure>
+                <h3>רותם פולברש</h3>
+                <span class="role">סטודנטית טל"מ</span>
+            </article>
+
+            <article class="team-item">
+                <figure class="avatar">
+                    <img src="images/מור בונפאד.jpg" alt="מור בונפאד תמונה">
+                </figure>
+                <h3>מור בונפאד</h3>
+                <span class="role">סטודנטית טל"מ</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- חלק 4: מידע על פיתוח האתר -->
+    <section class="about-card dev">
+        <h2 class="about-title">פיתוח האתר</h2>
+        <div class="dev-wrap">
+            <p>האתר פותח במסגרת פרויקט בקורס פיתוח אתרי אינטרנט של המרצה אוהד ביאלי, שנה א׳, תשפ״ה.</p>
+            <figure class="hit">
+                <img src="images/logo hit - telem.png" alt="HIT - הפקולטה לטכנולוגיות למידה">
+                <figcaption>
+                    <a href="https://www.hit.ac.il/telem/overview" target="_blank" rel="noopener">הפקולטה לטכנולוגיות למידה</a>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+</main>
+
+<!-- ===== פוטר ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+
+        <!-- רשתות חברתיות -->
+        <div class="social">
+            <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+            <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+            <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+        </div>
+
+        <!-- ניווט תחתון -->
+        <nav class="footer-nav" aria-label="קישורי תחתית">
+            <a href="index.html">דף הבית</a>
+            <a href="shakshuka.html">מתכונים</a>
+            <a href="tip.html">טיפים</a>
+            <a href="about.html">אודות</a>
+            <a href="contactUs.html">צור קשר</a>
+            <a href="siteMap.html">מפת האתר</a>
+        </nav>
+
+        <!-- לוגו בפוטר -->
+        <a class="footer-brand" href="index.html">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+        </a>
+
+        <!-- זכויות יוצרים -->
+        <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>צור קשר | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכונים פשוטים, קלים וטעימים לכל אחד.">
+    <meta name="keywords" content="מתכונים, אוכל קל, שף צעיר, בישול למתחילים">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- קבצי עיצוב CSS -->
+    <link href="styles/reset.css" rel="stylesheet" />
+    <link href="styles/myStyle.css" rel="stylesheet" />
+    <link href="styles/page.css" rel="stylesheet" />
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png" />
+</head>
+
+<body class="page-contact">
+
+<!-- ===== כותרת עליונה וניווט ראשי ===== -->
+<header class="site-header fancy" role="banner">
+    <div class="nav-card">
+        <!-- לוגו עם קישור לדף הבית -->
+        <a class="brand" href=index.html aria-label="דף הבית">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+        </a>
+
+        <!-- תפריט ניווט ראשי -->
+        <nav class="main-nav" aria-label="ניווט ראשי">
+            <ul>
+                <li><a href="index.html">דף הבית</a></li>
+                <li class="dropdown">
+                    <a href="shakshuka.html">מתכונים </a>
+                    <ul class="dropdown-content">
+                        <li><a href="shakshuka.html">שקשוקה</a></li>
+                        <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                        <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                    </ul>
+                </li>
+                <li><a href="tip.html">טיפים</a></li>
+                <li><a class="active" href="about.html">אודות</a></li>
+                <li><a href="contactUs.html">צור קשר</a></li>
+                <li><a href="siteMap.html">מפת האתר</a></li>
+            </ul>
+        </nav>
+
+
+        <!-- חיפוש -->
+        <div class="actions">
+            <form class="search" role="search">
+                <input type="search" placeholder="חיפוש מתכון…" />
+                <button type="submit" aria-label="חיפוש">🔍</button>
+            </form>
+        </div>
+    </div>
+</header>
+
+<!-- ===== אזור פתיחה - Hero ===== -->
+<section class="sub-hero contact-hero">
+    <div class="sub-hero__content">
+        <h1>צור קשר</h1>
+        <p>יש לכם שאלה על מתכון? תקלה באתר? הצעה לשיתוף פעולה? כתבו לנו ונחזור אליכם בהקדם.</p>
+    </div>
+</section>
+
+<!-- ===== טופס יצירת קשר ===== -->
+<main class="container">
+    <form class="contact-form" action="#" method="post">
+
+        <!-- שם פרטי -->
+        <div class="row">
+            <label for="firstName" class="req">שם פרטי</label>
+            <input id="firstName" name="firstName" type="text" placeholder="הקלידו שם פרטי" required autocomplete="given-name">
+        </div>
+
+        <!-- שם משפחה -->
+        <div class="row">
+            <label for="lastName" class="req">שם משפחה</label>
+            <input id="lastName" name="lastName" type="text" placeholder="הקלידו שם משפחה" required autocomplete="family-name">
+        </div>
+
+        <!-- מייל -->
+        <div class="row">
+            <label for="email" class="req">מייל</label>
+            <input id="email" name="email" type="email" placeholder="example@mail.com" required autocomplete="email">
+        </div>
+
+        <!-- טלפון -->
+        <div class="row">
+            <label for="phone" class="req">טלפון נייד</label>
+            <input id="phone" name="phone" type="tel" placeholder="050-0000000" required autocomplete="tel">
+        </div>
+
+        <!-- מין -->
+        <div class="row">
+            <fieldset class="inline group" aria-labelledby="genderLegend">
+                <legend id="genderLegend">מין</legend>
+                <label><input type="radio" name="gender" value="male"> גבר</label>
+                <label><input type="radio" name="gender" value="female"> אישה</label>
+                <label><input type="radio" name="gender" value="other"> אחר</label>
+            </fieldset>
+        </div>
+
+        <!-- סיבת הפנייה -->
+        <div class="row">
+            <fieldset class="inline group" aria-labelledby="reasonLegend">
+                <legend id="reasonLegend">סיבת הפנייה</legend>
+                <label><input type="checkbox" name="reason" value="recipe"> שאלה על מתכון</label>
+                <label><input type="checkbox" name="reason" value="technical"> בעיה טכנית</label>
+                <label><input type="checkbox" name="reason" value="business"> הצעה עסקית</label>
+                <label><input type="checkbox" name="reason" value="other"> אחר</label>
+            </fieldset>
+        </div>
+
+        <!-- תוכן הפנייה -->
+        <div class="row">
+            <label for="message">תוכן הפנייה</label>
+            <textarea id="message" name="message" placeholder="כתבו לנו כאן..." rows="5"></textarea>
+        </div>
+
+        <!-- כפתור שליחה -->
+        <div class="actions">
+            <button type="submit">שלח</button>
+        </div>
+    </form>
+</main>
+
+<!-- ===== פוטר ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+
+        <!-- רשתות חברתיות -->
+        <div class="social">
+            <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+            <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+            <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+        </div>
+
+        <!-- ניווט תחתון -->
+        <nav class="footer-nav" aria-label="קישורי תחתית">
+            <a href="index.html">דף הבית</a>
+            <a href="shakshuka.html">מתכונים</a>
+            <a href="tip.html">טיפים</a>
+            <a href=about.html>אודות</a>
+            <a href="contactUs.html">צור קשר</a>
+            <a href="siteMap.html">מפת האתר</a>
+        </nav>
+
+        <!-- לוגו בפוטר -->
+        <a class="footer-brand" href="index.html">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+        </a>
+
+        <!-- זכויות יוצרים -->
+        <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>קאפקייק וניל | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכון לקאפקייק וניל רך עם זיגוג קל להכנה.">
+    <meta name="keywords" content="קאפקייק, קינוחים, מתכון, השף הצעיר, בישול קל, אפייה ביתית">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/pure-min.css"
+          integrity="sha384-oAOxQR6DkCoMliIh8yFnu25d7Eq/PHS21PClpwjOTeU2jRSq11vu66rf90/cZr47"
+          crossorigin="anonymous">
+    <link href="styles/reset.css" rel="stylesheet" />
+    <link href="styles/myStyle.css" rel="stylesheet">
+
+    <!-- JS -->
+    <script src="jScripts/jquery-1.12.0.min.js"></script>
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png">
+</head>
+
+<body class="page-recipes">
+<div id="container">
+
+    <!-- ===== כותרת עליונה וניווט ===== -->
+    <header class="site-header fancy" role="banner">
+        <div class="nav-card">
+            <a class="brand" href="index.html" aria-label="דף הבית">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+            </a>
+            <!-- תפריט ניווט ראשי -->
+            <nav class="main-nav" aria-label="ניווט ראשי">
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li class="dropdown">
+                        <a href="shakshuka.html">מתכונים </a>
+                        <ul class="dropdown-content">
+                            <li><a href="shakshuka.html">שקשוקה</a></li>
+                            <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                            <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tip.html">טיפים</a></li>
+                    <li><a class="active" href="about.html">אודות</a></li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                    <li><a href="siteMap.html">מפת האתר</a></li>
+                </ul>
+            </nav>
+
+
+            <!-- שדה חיפוש -->
+            <div class="actions">
+                <form class="search" role="search">
+                    <input type="search" placeholder="חיפוש מתכון…" />
+                    <button type="submit" aria-label="חיפוש">🔍</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== תוכן ראשי ===== -->
+    <main id="main" class="page" role="main">
+
+        <!-- פירורי לחם -->
+        <nav class="breadcrumbs" aria-label="פירורי לחם">
+            <ol>
+                <li><a href="index.html">דף הבית</a></li>
+                <li><a href="recipes.html">מתכונים</a></li>
+                <li><a href="category-desserts.html">קינוחים</a></li>
+                <li aria-current="page">קאפקייק וניל </li>
+            </ol>
+        </nav>
+
+        <!-- כותרת + תגיות -->
+        <header class="recipe-header">
+            <h1 class="recipe-title">קאפקייק וניל </h1>
+            <div class="recipe-tags">
+                <span class="tag"> קינוחים</span>
+                <span class="tag">קל להכנה</span>
+                <span class="tag"> ⏱ 30 דקות</span>
+            </div>
+        </header>
+
+        <!-- תמונה + כרטיס מידע -->
+        <section class="recipe-hero" aria-label="תמונה וכרטיס מידע">
+            <figure class="recipe-figure">
+                <img src="images/cupcake.jpg" alt="קאפקייק וניל עם זיגוג וניל" />
+                <figcaption class="visually-hidden">קאפקייק וניל עם זיגוג</figcaption>
+            </figure>
+
+            <aside class="recipe-meta" aria-label="מידע על המתכון">
+                <ul class="meta-grid">
+                    <li><span class="meta-label">זמן הכנה</span><span class="meta-value"> 15 דק׳ </span></li>
+                    <li><span class="meta-label">זמן אפייה</span><span class="meta-value"> 15 דק׳</span></li>
+                    <li><span class="meta-label">דרגת קושי</span><span class="meta-value"> קל </span></li>
+                    <li><span class="meta-label">מנות</span><span class="meta-value"> 12 יח׳</span></li>
+                </ul>
+
+                <div class="recipe-actions">
+                    <button class="btn btn-primary" aria-label="הדפסת המתכון">הדפסה</button>
+                    <button class="btn btn-secondary" aria-label="שמירה למועדפים">שמרו למועדפים</button>
+                    <button class="btn btn-secondary" aria-label="שיתוף מתכון">שתפו</button>
+                </div>
+
+                <div class="rating" aria-label="דירוג">
+                    <span aria-hidden="true">★★★★★</span>
+                    <span class="rating-text">4.8 (96 ביקורות)</span>
+                </div>
+            </aside>
+        </section>
+
+        <!-- גוף המתכון -->
+        <div class="recipe-layout">
+            <article class="recipe-body">
+
+                <!-- מצרכים -->
+                <section id="ingredients" class="card" aria-labelledby="ingredients-title">
+                    <div class="section-header">
+                        <h2 id="ingredients-title">מצרכים</h2>
+                        <button class="link-like" aria-label="העתקת רשימת המצרכים">העתקה לרשימת קניות</button>
+                    </div>
+
+                    <h3>לקאפקייק</h3>
+                    <ul class="ingredients-list">
+                        <li><label><input type="checkbox"> 1½ כוסות קמח</label></li>
+                        <li><label><input type="checkbox"> ¾ כוס סוכר</label></li>
+                        <li><label><input type="checkbox"> 1 כפית אבקת אפייה</label></li>
+                        <li><label><input type="checkbox"> ½ כפית סודה לשתייה</label></li>
+                        <li><label><input type="checkbox"> קורט מלח</label></li>
+                        <li><label><input type="checkbox"> 2 ביצים</label></li>
+                        <li><label><input type="checkbox"> ½ כוס שמן צמחי</label></li>
+                        <li><label><input type="checkbox"> ¾ כוס חלב</label></li>
+                        <li><label><input type="checkbox"> 1 כפית תמצית וניל איכותית</label></li>
+                    </ul>
+
+                    <h3>לזיגוג וניל</h3>
+                    <ul class="ingredients-list">
+                        <li><label><input type="checkbox"> 100 גר׳ חמאה רכה</label></li>
+                        <li><label><input type="checkbox"> 1½ כוסות אבקת סוכר</label></li>
+                        <li><label><input type="checkbox"> 1–2 כפות חלב</label></li>
+                        <li><label><input type="checkbox"> 1 כפית תמצית וניל</label></li>
+                        <li><label><input type="checkbox"> סוכריות לקישוט (אופציונלי)</label></li>
+                    </ul>
+                </section>
+
+                <!-- שלבי הכנה -->
+                <section id="steps" class="card" aria-labelledby="steps-title">
+                    <div class="section-header">
+                        <h2 id="steps-title">אופן ההכנה</h2>
+                        <a class="link-like" href="#tips">דלג לטיפים</a>
+                    </div>
+                    <ol class="steps-list">
+                        <li>מחממים תנור ל-180°C ומכינים תבנית מאפינס עם מנג׳טים.</li>
+                        <li>בקערה מערבבים קמח, סוכר, אבקת אפייה, סודה ומלח.</li>
+                        <li>בקערה נפרדת טורפים ביצים, שמן, חלב ותמצית וניל; מאחדים לתערובת אחידה.</li>
+                        <li>מחלקים למנג׳טים עד כ-¾ גובה ואופים 14–16 דק׳ עד שקיסם יוצא יבש. מצננים היטב.</li>
+                        <li>מכינים זיגוג: מקציפים חמאה, מוסיפים אבקת סוכר בהדרגה, חלב ווניל עד קרם חלק.</li>
+                        <li>מעבירים לשק זילוף ומקשטים מעל. מוסיפים סוכריות אם רוצים.</li>
+                    </ol>
+                </section>
+
+                <!-- טיפים -->
+                <section id="tips" class="card soft" aria-labelledby="tips-title">
+                    <h2 id="tips-title">טיפים</h2>
+                    <ul class="bullets">
+                        <li>לא לערבב יתר על המידה - לקבלת מרקם אוורירי.</li>
+                        <li>אפשר להחליף חלב ביוגורט לשדרוג עסיסיות.</li>
+                        <li>גרסת שוקולד: הוסיפו 2 כפות קקאו והפחיתו 2 כפות קמח.</li>
+                    </ul>
+                </section>
+            </article>
+
+            <!-- סיידבר -->
+            <aside class="recipe-aside" aria-label="מידע נוסף">
+                <section class="card" aria-labelledby="nutrition-title">
+                    <h3 id="nutrition-title">מידע תזונתי (ליחידה)</h3>
+                    <dl class="nutrition">
+                        <div><dt>קלוריות</dt><dd>210</dd></div>
+                        <div><dt>חלבון</dt><dd>3 ג׳</dd></div>
+                        <div><dt>פחמימות</dt><dd>28 ג׳</dd></div>
+                        <div><dt>שומן</dt><dd>9 ג׳</dd></div>
+                    </dl>
+                </section>
+
+                <section class="card tags" aria-labelledby="tags-title">
+                    <h3 id="tags-title">תגיות</h3>
+                    <ul>
+                        <li><a href="tag-desserts.html">#קינוחים</a></li>
+                        <li><a href="tag-baking.html">#אפייה</a></li>
+                        <li><a href="tag-vanilla.html">#וניל</a></li>
+                    </ul>
+                </section>
+
+                <section class="card author" aria-labelledby="author-title">
+                    <h3 id="author-title">מחברת המתכון</h3>
+                    <div class="author-box">
+                        <img src="images/אורן%20סוויט.png" alt="תמונת מחברת המתכון אורן סוויט" />
+                        <div>
+                            <div class="author-name">אורן סוויט</div>
+                            <p class="author-bio">מדריך אפייה ביתית - פשוט, טעים ומרשים.</p>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <!-- מתכונים דומים -->
+        <section class="related" aria-labelledby="related-title">
+            <h2 id="related-title">מתכונים דומים</h2>
+            <ul class="cards">
+                <li class="card recipe-card">
+                    <a href="recipe-chocolate-muffins.html">
+                        <img src="images/קאפקייק%20שוקולד.jpg" alt="מאפינס שוקולד">
+                        <h3>מאפינס שוקולד</h3>
+                    </a>
+                </li>
+                <li class="card recipe-card">
+                    <a href="recipe-banana-bread.html">
+                        <img src="images/בננה%20ברד%202.jpg" alt="בננה ברד">
+                        <h3>בננה ברד קלאסי</h3>
+                    </a>
+                </li>
+                <li class="card recipe-card">
+                    <a href="recipe-cheesecake-cups.html">
+                        <img src="images/כוסות%20גבינה.jpg" alt="כוסות צ׳יזקייק">
+                        <h3>כוסות צ׳יזקייק זריזות</h3>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- תגובות -->
+        <section id="comments" class="comments" aria-labelledby="comments-title">
+            <h2 id="comments-title">תגובות</h2>
+            <form class="comment-form" aria-label="טופס תגובה">
+                <label>שם מלא
+                    <input type="text" name="name" placeholder="שמי המלא" required />
+                </label>
+                <label>תגובה
+                    <textarea name="message" rows="4" placeholder="מה חשבתם על המתכון?" required></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">שליחה</button>
+            </form>
+
+            <ul class="comment-list">
+                <li class="comment">
+                    <h4 class="comment-author">מאיה</h4>
+                    <time datetime="2025-10-03">03.10.2025</time>
+                    <p>מושלם ליום הולדת! הוספתי מעט גרידת לימון לזיגוג אליפות.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- פוטר -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="social">
+                <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+                <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+                <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+            </div>
+
+            <!-- ניווט תחתון -->
+            <nav class="footer-nav" aria-label="קישורי תחתית">
+                <a href="index.html">דף הבית</a>
+                <a href="shakshuka.html">מתכונים</a>
+                <a href="tip.html">טיפים</a>
+                <a href="about.html">אודות</a>
+                <a href="contactUs.html">צור קשר</a>
+                <a href="siteMap.html">מפת האתר</a>
+            </nav>
+            <a class="footer-brand" href="index.html">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+            </a>
+
+            <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>טיפים | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכונים פשוטים, קלים וטעימים לכל אחד.">
+    <meta name="keywords" content="מתכונים, אוכל קל, שף צעיר, בישול למתחילים">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- קבצי עיצוב -->
+    <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/pure-min.css" integrity="sha384-oAOxQR6DkCoMliIh8yFnu25d7Eq/PHS21PClpwjOTeU2jRSq11vu66rf90/cZr47" crossorigin="anonymous">
+
+    <link href="styles/reset.css" rel="stylesheet" />
+    <link href="styles/myStyle.css" rel="stylesheet" />
+    
+    <script src="jScripts/jquery-1.12.0.min.js"></script>
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png">
+</head>
+
+<body class="page-tips">
+<div id="container">
+
+    <!-- ===== כותרת עליונה וניווט ===== -->
+    <header class="site-header fancy" role="banner">
+        <div class="nav-card">
+            <a class="brand" href="index.html" aria-label="דף הבית">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+            </a>
+
+            <nav class="main-nav" aria-label="ניווט ראשי">
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li class="dropdown">
+                        <a href="shakshuka.html">מתכונים </a>
+                        <ul class="dropdown-content">
+                            <li><a href="shakshuka.html">שקשוקה</a></li>
+                            <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                            <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tip.html">טיפים</a></li>
+                    <li><a href="about.html">אודות</a></li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                    <li><a href="siteMap.html">מפת האתר</a></li>
+                </ul>
+            </nav>
+
+            <div class="actions">
+                <form class="search" role="search">
+                    <input type="search" placeholder="חיפוש מתכון…" />
+                    <button type="submit" aria-label="חיפוש">🔍</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== פתיח הדף (Hero) ===== -->
+    <section class="page-hero container">
+        <h1>טיפים למטבח חכם</h1>
+
+        <!-- סינון לפי נושא -->
+        <div class="chips" role="list" aria-label="סינון לפי נושא">
+            <button role="listitem" class="chip is-active">הכול</button>
+            <button role="listitem" class="chip">חסכון בזמן ⏱️</button>
+            <button role="listitem" class="chip">ניקיון 🍋</button>
+            <button role="listitem" class="chip">אחסון 🫙</button>
+            <button role="listitem" class="chip">אפייה 🥐</button>
+            <button role="listitem" class="chip">בישול 🍳</button>
+            <button role="listitem" class="chip">ארגון מטבח 🧺</button>
+        </div>
+    </section>
+
+    <!-- ===== טיפ מומלץ ===== -->
+    <section class="featured container">
+        <article class="card feature">
+            <div class="feature-media" aria-hidden="true">
+                <img src="images/Caesar%20Dressing.jpg" alt="סלט קיסר עם רוטב" />
+            </div>
+
+            <div class="feature-body">
+                <p class="eyebrow">טיפ השבוע</p>
+                <h2>רוטב קיסר ביתי מ-3 מרכיבים תוך 3 דקות</h2>
+                <p class="muted">
+                    בצנצנת נקייה ערבבו מיונז, מיץ לימון ופרמזן מגורד. ניעור נמרץ - וקיבלתם רוטב משגע בלי בלנדר ובלי לכלוך.
+                    לשדרוג: כפית ממרח אנשובי וקורט פלפל שחור.
+                </p>
+
+                <div class="actions">
+                    <button class="btn ghost" type="button">שמור במועדפים ★</button>
+                </div>
+
+                <ul class="meta">
+                    <li>⏱️ זמן קריאה: דקה</li>
+                    <li>סלטים</li>
+                    <li>רמת קושי: קל</li>
+                </ul>
+            </div>
+        </article>
+    </section>
+
+    <!-- ===== תוכן ראשי ===== -->
+    <main class="container layout">
+
+        <!-- עמוד צדדי (Aside) -->
+        <aside class="sidebar">
+            <section class="side-card">
+                <h3>טיפ היום</h3>
+                <p class="muted">
+                    שום קצוץ קופא נהדר: ערבבו עם מעט שמן זית, חלקו לתבנית קוביות והקפיאו.
+                    נוח לשימוש מהיר לבישול.
+                </p>
+                <button class="btn accent block">קבלו התראה יומית</button>
+            </section>
+
+            <section class="side-card">
+                <h3>סננו לפי</h3>
+                <div class="filters">
+                    <button class="chip sm is-active">כל הטיפים</button>
+                    <button class="chip sm">הכנה</button>
+                    <button class="chip sm">ניקיון</button>
+                    <button class="chip sm">מוצרים</button>
+                    <button class="chip sm">אחסון</button>
+                </div>
+            </section>
+
+            <section class="side-card">
+                <h3>הכי נקראים</h3>
+                <ul class="toplist">
+                    <li><a href="#">איך לשמור על חסה פריכה לשבוע</a></li>
+                    <li><a href="#">אפייה בטוסטר אובן - המדריך</a></li>
+                    <li><a href="#">10 שימושים ללימון במטבח</a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- ===== רשימת טיפים ===== -->
+        <section class="grid" aria-label="רשימת טיפים">
+            <!-- כל כרטיס טיפ -->
+            <article class="card tip">
+                <div class="tip-media"><img src="images/Simple%20Salad.jpg" alt="חסה ירוקה רעננה בקערה"></div>
+                <div class="tip-body">
+                    <h3><a href="#">עלים תמיד פריכים</a></h3>
+                    <p class="muted">שטפו, ייבשו היטב, עטפו בנייר סופג והכניסו לקופסה אטומה.</p>
+                    <ul class="meta"><li>⏱️ 1 דק׳</li><li>סלטים</li><li>קל</li></ul>
+                </div>
+            </article>
+
+            <article class="card tip">
+                <div class="tip-media"><img src="images/Freezer%20Bags%20.jpg" alt="שקיות במקפיא עם אורז וירקות מבושלים מראש"></div>
+                <div class="tip-body">
+                    <h3><a href="#">קיצורי דרך לארוחה מהירה</a></h3>
+                    <p class="muted">שמרו שקיות שעתוק - אורז או קינואה מבושלים מראש במקפיא.</p>
+                    <ul class="meta"><li>⏱️ 1 דק׳</li><li>חסכון בזמן</li><li>קל</li></ul>
+                </div>
+            </article>
+
+            <article class="card tip">
+                <div class="tip-media"><img src="images/wooden%20board.jpg" alt="קרש חיתוך מעץ עם חצי לימון"></div>
+                <div class="tip-body">
+                    <h3><a href="#">ניקוי קרש עץ</a></h3>
+                    <p class="muted">מלח גס ולימון עושים פלאים. שפשפו ושטפו במים חמימים.</p>
+                    <ul class="meta"><li>⏱️ 1 דק׳</li><li>ניקיון</li><li>קל</li></ul>
+                </div>
+            </article>
+
+            <article class="card tip">
+                <div class="tip-media"><img src="images/flour.jpg" alt="צנצנת קמח עם כף עץ"></div>
+                <div class="tip-body">
+                    <h3><a href="#">אחסון קמח נכון</a></h3>
+                    <p class="muted">קמח בכלי אטום במקפיא מונע חרקים ושומר טריות לאורך זמן.</p>
+                    <ul class="meta"><li>⏱️ 2 דק׳</li><li>אחסון</li><li>קל</li></ul>
+                </div>
+            </article>
+
+            <article class="card tip">
+                <div class="tip-media"><img src="images/eggs.jpg" alt="שלוש ביצים חומות ליד קערה על משטח מטבח"></div>
+                <div class="tip-body">
+                    <h3><a href="#">ביצים בטמפרטורת חדר</a></h3>
+                    <p class="muted">לאפייה חלקה יותר - הוציאו ביצים 30 דק׳ לפני ההכנה.</p>
+                    <ul class="meta"><li>⏱️ 30 שנ׳</li><li>אפייה</li><li>קל</li></ul>
+                </div>
+            </article>
+
+            <article class="card tip">
+                <div class="tip-media"><img src="images/One%20Pot%20Spaghetti%20with%20Meat%20Sauce%20-%20Bowl%20of%20Delicious.jpg" alt="סיר פסטה עם רוטב ותוספות"></div>
+                <div class="tip-body">
+                    <h3><a href="#">סיר אחד - פחות כלים</a></h3>
+                    <p class="muted">אטריות, רוטב ותוספות - בישול משותף חוסך זמן וניקיון.</p>
+                    <ul class="meta"><li>⏱️ 2 דק׳</li><li>בישול</li><li>קל</li></ul>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- ===== פוטר ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <!-- רשתות חברתיות -->
+            <div class="social">
+                <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+                <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+                <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+            </div>
+
+            <!-- ניווט תחתון -->
+            <nav class="footer-nav" aria-label="קישורי תחתית">
+                <a href="index.html">דף הבית</a>
+                <a href="shakshuka.html">מתכונים</a>
+                <a href="tip.html">טיפים</a>
+                <a href="about.html">אודות</a>
+                <a href="contactUs.html">צור קשר</a>
+                <a href="siteMap.html">מפת האתר</a>
+            </nav>
+
+            <!-- לוגו -->
+            <a class="footer-brand" href="index.html">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+            </a>
+
+            <!-- זכויות יוצרים -->
+            <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

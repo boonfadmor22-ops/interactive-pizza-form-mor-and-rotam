@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>מפת האתר | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכונים פשוטים, קלים וטעימים לכל אחד.">
+    <meta name="keywords" content="מתכונים, אוכל קל, שף צעיר, בישול למתחילים">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- קבצי עיצוב -->
+    <link href="styles/reset.css" rel="stylesheet">
+    <link href="styles/myStyle.css" rel="stylesheet">
+
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png">
+</head>
+
+<body class="page-sitemap">
+
+<!-- ===== כותרת עליונה וניווט ===== -->
+<header class="site-header fancy" role="banner">
+    <div class="nav-card">
+        <!-- לוגו עם קישור לדף הבית -->
+        <a class="brand" href="index.html" aria-label="דף הבית">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+        </a>
+
+        <!-- תפריט ניווט -->
+        <nav class="main-nav" aria-label="ניווט ראשי">
+            <ul>
+                <li><a href="index.html">דף הבית</a></li>
+                <li class="dropdown">
+                    <a href="shakshuka.html">מתכונים </a>
+                    <ul class="dropdown-content">
+                        <li><a href="shakshuka.html">שקשוקה</a></li>
+                        <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                        <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                    </ul>
+                </li>
+                <li><a href="tip.html">טיפים</a></li>
+                <li><a href="about.html">אודות</a></li>
+                <li><a href="contactUs.html">צור קשר</a></li>
+                <li><a class="active" href="siteMap.html">מפת האתר</a></li>
+            </ul>
+        </nav>
+
+        <!-- חיפוש -->
+        <div class="actions">
+            <form class="search" role="search">
+                <input type="search" placeholder="חיפוש מתכון…" />
+                <button type="submit" aria-label="חיפוש">🔍</button>
+            </form>
+        </div>
+    </div>
+</header>
+
+<!-- ===== פתיח הדף ===== -->
+<section class="sub-hero sitemap-hero">
+    <div class="sub-hero__content">
+        <h1>מפת האתר</h1>
+        <p>כל העמודים והקטגוריות במקום אחד.</p>
+        <p> מצאתם באג בניווט? ספרו לנו בעמוד ״צור קשר״.</p>
+
+    </div>
+</section>
+
+<!-- ===== תוכן ראשי ===== -->
+<main class="sitemap-container" role="main">
+    <nav class="sitemap-grid" aria-label="מפת אתר">
+
+        <!-- דפים ראשיים -->
+        <section class="site-card">
+            <h2 class="card-title">דפים ראשיים</h2>
+            <ul class="link-list">
+                <li><a href="index.html">דף הבית</a></li>
+                <li><a href="shakshuka.html">מתכונים</a></li>
+                <li><a href="tip.html">טיפים</a></li>
+                <li><a href="about.html">אודות</a></li>
+                <li><a href="contactUs.html">צור קשר</a></li>
+                <li><a href="siteMap.html" aria-current="page">מפת האתר</a></li>
+            </ul>
+        </section>
+
+        <!-- מתכונים -->
+        <section class="site-card">
+            <h2 class="card-title">מתכונים</h2>
+            <details open>
+                <summary>קטגוריות</summary>
+                <ul class="link-list">
+                    <li><a href="caesar-salad.html">סלטים</a></li>
+                    <li><a href="shakshuka.html">בוקר</a></li>
+                    <li><a href="cupcake.html">אפייה</a></li>
+                    <li><a href="shakshuka.html">מהיר</a></li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>דפים נבחרים</summary>
+                <ul class="link-list">
+                    <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                    <li><a href="cupcake.html">קאפקייקס וניל</a></li>
+                    <li><a href="shakshuka.html">שקשוקה</a></li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- טיפים -->
+        <section class="site-card">
+            <h2 class="card-title">טיפים</h2>
+            <details open>
+                <summary>נושאים</summary>
+                <ul class="link-list">
+                    <li><a href="tip.html#flour">אחסון קמח נכון</a></li>
+                    <li><a href="tip.html#eggs">ביצים בטמפרטורת חדר</a></li>
+                    <li><a href="tip.html#storage">אחסון ומטבח</a></li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- מידע כללי -->
+        <section class="site-card">
+            <h2 class="card-title">מידע</h2>
+            <ul class="link-list">
+                <li><a href="odot.html">אודות האתר</a></li>
+                <li><a href="contect.html">צור קשר</a></li>
+            </ul>
+        </section>
+
+        <!-- קישורים שימושיים -->
+        <section class="site-card">
+            <h2 class="card-title">קישורים שימושיים</h2>
+            <ul class="link-list">
+                <li><a href="index.html#latest">מה חדש</a></li>
+                <li><a href="index.html#cats">קטגוריות בבית</a></li>
+                <li><a href="index.html#tips">טיפים נבחרים בבית</a></li>
+            </ul>
+        </section>
+
+        <!-- עדכון אחרון -->
+        <section class="site-card small">
+            <h2 class="card-title">עדכון אחרון</h2>
+            <p class="meta">אוקטובר 2025 · גרסה 1.0</p>
+        </section>
+    </nav>
+</main>
+
+<!-- ===== פוטר ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <!-- רשתות חברתיות -->
+        <div class="social">
+            <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+            <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+            <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+        </div>
+
+        <!-- ניווט תחתון -->
+        <nav class="footer-nav" aria-label="קישורי תחתית">
+            <a href="index.html">דף הבית</a>
+            <a href="shakshuka.html">מתכונים</a>
+            <a href="tip.html">טיפים</a>
+            <a href="about.html">אודות</a>
+            <a href="contactUs.html">צור קשר</a>
+            <a href="siteMap.html">מפת האתר</a>
+        </nav>
+
+        <!-- לוגו -->
+        <a class="footer-brand" href="index.html">
+            <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+        </a>
+
+        <!-- זכויות יוצרים -->
+        <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+    </div>
+</footer>
+
+</body>
+</html>

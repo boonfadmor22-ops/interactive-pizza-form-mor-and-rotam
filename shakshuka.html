@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>שקשוקה | השף הצעיר</title>
+    <!-- תיאור-->
+    <meta name="description" content="השף הצעיר - מתכון לשקשוקה ביתית ברוטב עגבניות עשיר עם ביצים רכות.">
+    <meta name="keywords" content="שקשוקה, מתכון, עגבניות, ביצים, השף הצעיר, בישול קל">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/pure-min.css" integrity="sha384-oAOxQR6DkCoMliIh8yFnu25d7Eq/PHS21PClpwjOTeU2jRSq11vu66rf90/cZr47" crossorigin="anonymous">
+    <link href="styles/reset.css" rel="stylesheet" />
+    <link href="styles/myStyle.css" rel="stylesheet">
+    <link href="styles/page.css" rel="stylesheet">
+
+    <!-- JS -->
+    <script src="jScripts/jquery-1.12.0.min.js"></script>
+
+
+    <!-- אייקון טאבים -->
+    <link rel="icon" type="image/png" href="images/לוגו.png">
+</head>
+
+<body class="page-recipes">
+<div id="container">
+
+    <!-- ===== כותרת עליונה וניווט ===== -->
+    <header class="site-header fancy" role="banner">
+        <div class="nav-card">
+            <a class="brand" href="index.html" aria-label="דף הבית">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר" class="site-logo">
+            </a>
+            <nav class="main-nav" aria-label="ניווט ראשי">
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li class="dropdown">
+                        <a href="shakshuka.html">מתכונים </a>
+                        <ul class="dropdown-content">
+                            <li><a href="shakshuka.html">שקשוקה</a></li>
+                            <li><a href="caesar-salad.html">סלט קיסר</a></li>
+                            <li><a href="cupcake.html">קאפקייק וניל</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tip.html">טיפים</a></li>
+                    <li><a href="about.html">אודות</a></li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                    <li><a href="siteMap.html">מפת האתר</a></li>
+                </ul>
+            </nav>
+
+            <!-- חיפוש -->
+            <div class="actions">
+                <form class="search" role="search">
+                    <input type="search" placeholder="חיפוש מתכון…" />
+                    <button type="submit" aria-label="חיפוש">🔍</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== תוכן ראשי ===== -->
+    <main id="main" class="page" role="main">
+
+        <!-- פירורי לחם -->
+        <nav class="breadcrumbs" aria-label="פירורי לחם">
+            <ol>
+                <li><a href="index.html">דף הבית</a></li>
+                <li><a href="shakshuka.html">מתכונים</a></li>
+                <li><a href="#">ארוחות בוקר</a></li>
+                <li aria-current="page">שקשוקה ביתית</li>
+            </ol>
+        </nav>
+
+        <!-- כותרת ותגיות -->
+        <header class="recipe-header">
+            <h1 class="recipe-title">שקשוקה ביתית</h1>
+            <div class="recipe-tags">
+                <span class="tag">🍳 מחבת אחת</span>
+                <span class="tag">קל להכנה</span>
+                <span class="tag">⏱ 25 דקות</span>
+            </div>
+        </header>
+
+        <!-- תמונה + כרטיס מידע -->
+        <section class="recipe-hero" aria-label="תמונה וכרטיס מידע">
+            <figure class="recipe-figure">
+                <img src="images/שקשוקה.jpg" alt="שקשוקה ביתית ברוטב עגבניות עם ביצים" width="200" height="160" />
+            </figure>
+
+            <aside class="recipe-meta" aria-label="מידע על המתכון">
+                <ul class="meta-grid">
+                    <li><span class="meta-label">זמן הכנה</span><span class="meta-value"> 10 דק׳</span></li>
+                    <li><span class="meta-label">זמן בישול</span><span class="meta-value"> 15 דק׳</span></li>
+                    <li><span class="meta-label">דרגת קושי</span><span class="meta-value"> קל </span></li>
+                    <li><span class="meta-label">מנות</span><span class="meta-value"> 4 </span></li>
+                </ul>
+
+                <div class="recipe-actions">
+                    <button class="btn btn-primary" aria-label="הדפסת המתכון">הדפסה</button>
+                    <button class="btn btn-secondary" aria-label="שמירה למועדפים">שמרו למועדפים</button>
+                    <button class="btn btn-secondary" aria-label="שיתוף מתכון">שתפו</button>
+                </div>
+
+                <div class="rating" aria-label="דירוג מתכון">
+                    <span aria-hidden="true">★★★★★</span>
+                    <span class="rating-text">4.8 (102 ביקורות)</span>
+                </div>
+            </aside>
+        </section>
+
+        <!-- מתכון -->
+        <div class="recipe-layout">
+            <article class="recipe-body">
+
+                <!-- מצרכים -->
+                <section id="ingredients" class="card" aria-labelledby="ingredients-title">
+                    <div class="section-header">
+                        <h2 id="ingredients-title">מצרכים</h2>
+                        <button class="link-like" aria-label="העתקת רשימת המצרכים">העתקה לרשימת קניות</button>
+                    </div>
+                    <ul class="ingredients-list">
+                        <li><label><input type="checkbox" /> 3 כפות שמן זית</label></li>
+                        <li><label><input type="checkbox" /> בצל בינוני קצוץ</label></li>
+                        <li><label><input type="checkbox" /> 2 שיני שום כתושות</label></li>
+                        <li><label><input type="checkbox" /> פלפל אדום קצוץ</label></li>
+                        <li><label><input type="checkbox" /> 4 עגבניות מגורדות (או קופסה של עגבניות מרוסקות)</label></li>
+                        <li><label><input type="checkbox" /> 1 כף רסק עגבניות</label></li>
+                        <li><label><input type="checkbox" /> 1 כפית פפריקה מתוקה + קורט חריפה</label></li>
+                        <li><label><input type="checkbox" /> מלח ופלפל שחור</label></li>
+                        <li><label><input type="checkbox" /> 4 ביצים טריות</label></li>
+                        <li><label><input type="checkbox" /> חופן פטרוזיליה או כוסברה לקישוט</label></li>
+                    </ul>
+                </section>
+
+                <!-- אופן ההכנה -->
+                <section id="steps" class="card" aria-labelledby="steps-title">
+                    <div class="section-header">
+                        <h2 id="steps-title">אופן ההכנה</h2>
+                        <a class="link-like" href="#tips">דלג לטיפים</a>
+                    </div>
+
+                    <ol class="steps-list">
+                        <li>מחממים מחבת רחבה עם שמן זית ומזהיבים את הבצל.</li>
+                        <li>מוסיפים שום ופלפל אדום ומטגנים עוד דקה.</li>
+                        <li>מוסיפים עגבניות, רסק ותבלינים; מבשלים 6–8 דקות עד שהרוטב מסמיך.</li>
+                        <li>יוצרים גומות, שוברים פנימה את הביצים ומכסים עד שהחלבון מתייצב.</li>
+                        <li>מפזרים עשבי תיבול ומגישים חם עם חלה או פיתה.</li>
+                    </ol>
+                </section>
+
+                <!-- טיפים -->
+                <section id="tips" class="card soft" aria-labelledby="tips-title">
+                    <h2 id="tips-title">טיפים</h2>
+                    <ul class="bullets">
+                        <li>גרסה ירוקה: החליפו חלק מהעגבניות בפלפלים ירוקים ותרד.</li>
+                        <li>פיקנטי יותר: הוסיפו פלפל צ׳ילי קצוץ או אריסה.</li>
+                        <li>מנות אישיות: אפו בתנור במחבתות קטנות וחסינות חום.</li>
+                    </ul>
+                </section>
+            </article>
+
+            <!-- עמודת צד -->
+            <aside class="recipe-aside" aria-label="מידע נוסף">
+                <section class="card" aria-labelledby="nutrition-title">
+                    <h3 id="nutrition-title">מידע תזונתי (למנה)</h3>
+                    <dl class="nutrition">
+                        <div><dt>קלוריות</dt><dd>180</dd></div>
+                        <div><dt>חלבון</dt><dd>10 ג׳</dd></div>
+                        <div><dt>פחמימות</dt><dd>9 ג׳</dd></div>
+                        <div><dt>שומן</dt><dd>12 ג׳</dd></div>
+                    </dl>
+                </section>
+
+                <section class="card tags" aria-labelledby="tags-title">
+                    <h3 id="tags-title">תגיות</h3>
+                    <ul>
+                        <li><a href="#">#ארוחת_בוקר</a></li>
+                        <li><a href="#">#מחבת_אחת</a></li>
+                        <li><a href="#">#מהיר</a></li>
+                    </ul>
+                </section>
+
+                <section class="card author" aria-labelledby="author-title">
+                    <h3 id="author-title">מחבר המתכון</h3>
+                    <div class="author-box">
+                        <img src="images/אבי%20לוי.png" alt="תמונת מחבר המתכון אבי לוי">
+                        <div>
+                            <div class="author-name">אבי לוי</div>
+                            <p class="author-bio">שף למטבח ים תיכוני, מאמין באוכל פשוט וטעים.</p>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <!-- מתכונים דומים -->
+        <section class="related" aria-labelledby="related-title">
+            <h2 id="related-title">מתכונים דומים</h2>
+            <ul class="cards">
+                <li class="card recipe-card"><a href="#"><img src="images/חומוס.jpg" alt="חומוס ביתי"><h3>חומוס ביתי</h3></a></li>
+                <li class="card recipe-card"><a href="#"><img src="images/פלאפל.jpg" alt="כדורי פלאפל"><h3>פלאפל</h3></a></li>
+                <li class="card recipe-card"><a href="#"><img src="images/סביח.jpg" alt="סביח"><h3>סביח</h3></a></li>
+            </ul>
+        </section>
+
+        <!-- תגובות -->
+        <section id="comments" class="comments" aria-labelledby="comments-title">
+            <h2 id="comments-title">תגובות</h2>
+            <form class="comment-form" aria-label="טופס תגובה">
+                <label>שם מלא<input type="text" name="name" placeholder="שמי המלא" required></label>
+                <label>תגובה<textarea name="message" rows="4" placeholder="מה חשבתם על המתכון?" required></textarea></label>
+                <button class="btn btn-primary" type="submit">שליחה</button>
+            </form>
+
+            <ul class="comment-list">
+                <li class="comment">
+                    <h4 class="comment-author">דנה</h4>
+                    <time datetime="2025-10-03">03.10.2025</time>
+                    <p>מדהים! הוספתי קצת צ׳ילי ויצא אש 🔥</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- ===== פוטר ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <!-- רשתות חברתיות -->
+            <div class="social">
+                <a class="ico youtube" href="https://youtube.com" target="_blank" rel="noopener"></a>
+                <a class="ico facebook" href="https://facebook.com" target="_blank" rel="noopener"></a>
+                <a class="ico instagram" href="https://instagram.com" target="_blank" rel="noopener"></a>
+            </div>
+
+            <!-- ניווט תחתון -->
+            <nav class="footer-nav" aria-label="קישורי תחתית">
+                <a href="index.html">דף הבית</a>
+                <a href="shakshuka.html">מתכונים</a>
+                <a href="tip.html">טיפים</a>
+                <a href="about.html">אודות</a>
+                <a href="contactUs.html">צור קשר</a>
+                <a href="siteMap.html">מפת האתר</a>
+            </nav>
+
+            <!-- לוגו -->
+            <a class="footer-brand" href="index.html">
+                <img src="images/לוגו.png" alt="לוגו השף הצעיר">
+            </a>
+
+            <p class="copyright">© 2025 השף הצעיר | כל הזכויות שמורות</p>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
